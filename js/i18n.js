@@ -1,9 +1,9 @@
 /* Static interface translations. */
 const I18N = {
-  "META.title_zh": "朱洋意 · 福建师范大学 · 计算机专业 | 个人作品集",
-  "META.title_en": "Zhu Yangyi · CS @ Fujian Normal University | Portfolio",
-  "META.desc_zh": "朱洋意，福建师范大学计算机专业本科生。福州黑客松客序项目主要参与 UI，团队已完成交付；有 C/C++ 等编程基础，寒假可到岗。",
-  "META.desc_en": "Zhu Yangyi, CS undergraduate at Fujian Normal University. UI contributor to Kexu, a delivered Fuzhou Hackathon team project. Programming foundations in C/C++; available during winter break.",
+  "META.title_zh": "朱洋意 · 福建师范大学 · 网络空间安全专业 | 个人作品集",
+  "META.title_en": "Zhu Yangyi · Cyberspace Security @ Fujian Normal University | Portfolio",
+  "META.desc_zh": "朱洋意，福建师范大学网络空间安全专业本科生。福州黑客松客序项目主要参与 UI，团队已完成交付；有 C/C++ 等编程基础，寒假可到岗。",
+  "META.desc_en": "Zhu Yangyi, Cyberspace Security undergraduate at Fujian Normal University. UI contributor to Kexu, a delivered Fuzhou Hackathon team project. Programming foundations in C/C++; available during winter break.",
   "nav.logo": {
     "zh": "朱洋意<span class=\"nav-logo-dot\">.</span>",
     "en": "Zhu Yangyi<span class=\"nav-logo-dot\">.</span>"
@@ -33,16 +33,16 @@ const I18N = {
     "en": "Download CV"
   },
   "hero.eyebrow": {
-    "zh": "PORTFOLIO — 福建师范大学 · 计算机专业 · 2025 级",
-    "en": "PORTFOLIO — FUJIAN NORMAL UNIVERSITY · CS MAJOR · CLASS OF 2025"
+    "zh": "PORTFOLIO — 福建师范大学 · 网络空间安全专业 · 2025 级",
+    "en": "PORTFOLIO — FUJIAN NORMAL UNIVERSITY · CYBERSPACE SECURITY · CLASS OF 2025"
   },
   "hero.typingLabel": {
     "zh": "IS",
     "en": "IS A"
   },
   "hero.desc": {
-    "zh": "福建师范大学计算机科学与技术专业本科生。<br />以 C / C++ 为主要学习语言，寻找<strong>寒假开发实习</strong>。",
-    "en": "Computer Science undergraduate at Fujian Normal University.<br />Learning C / C++ and seeking a <strong>winter-break development internship</strong>."
+    "zh": "福建师范大学网络空间安全专业本科生。<br />以 C / C++ 为主要学习语言，寻找<strong>寒假开发实习</strong>。",
+    "en": "Cyberspace Security undergraduate at Fujian Normal University.<br />Learning C / C++ and seeking a <strong>winter-break development internship</strong>."
   },
   "hero.cta1": {
     "zh": "查看项目 <span class=\"btn-arrow\">→</span>",
@@ -61,8 +61,8 @@ const I18N = {
     "en": "About Me<span class=\"sec-title-dot\">.</span>"
   },
   "about.lede": {
-    "zh": "我是朱洋意，福建师范大学计算机科学与技术专业 2025 级本科生。",
-    "en": "I’m Zhu Yangyi, a Computer Science undergraduate at Fujian Normal University, enrolled in 2025."
+    "zh": "我是朱洋意，福建师范大学网络空间安全专业 2025 级本科生。",
+    "en": "I’m Zhu Yangyi, a Cyberspace Security undergraduate at Fujian Normal University, enrolled in 2025."
   },
   "about.p1": {
     "zh": "目前主要学习 C 和 C++，进度到指针；也能编写 Java、Python、SQL 和基础 HTML。",
@@ -77,8 +77,8 @@ const I18N = {
     "en": "Fujian Normal University"
   },
   "about.eduMajor": {
-    "zh": "计算机科学与技术 · 本科 · 2025–2029（预计）",
-    "en": "Computer Science · B.Sc. · 2025–2029 (expected)"
+    "zh": "网络空间安全 · 本科 · 2025–2029（预计）",
+    "en": "Cyberspace Security · B.Sc. · 2025–2029 (expected)"
   },
   "skills.title": {
     "zh": "编程基础<span class=\"sec-title-dot\">.</span>",

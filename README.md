@@ -1,6 +1,6 @@
 # 朱洋意 · 个人作品集
 
-福建师范大学计算机科学与技术专业本科生，2025 级。主要学习 C / C++，当前进度到指针；有 Java、Python、SQL 与 HTML 基础。寒假可到岗，城市暂无偏好，出勤与时长待沟通。
+福建师范大学网络空间安全专业本科生，2025 级。主要学习 C / C++，当前进度到指针；有 Java、Python、SQL 与 HTML 基础。寒假可到岗，城市暂无偏好，出勤与时长待沟通。
 
 [在线作品集](https://wenhulaojiu.github.io/portfolio/) · [一页简历](https://wenhulaojiu.github.io/portfolio/resume.pdf)
 

@@ -1,11 +1,11 @@
 /* Public portfolio content. */
 const DATA = {
   "typingRoles": [
-    "计算机专业本科生",
+    "网络空间安全专业本科生",
     "C / C++ 学习者"
   ],
   "typingRolesEn": [
-    "CS Undergraduate",
+    "Cyberspace Security Undergraduate",
     "C / C++ Learner"
   ],
   "marquee": [
@@ -448,8 +448,8 @@ const DATA = {
         "major",
         "grade"
       ],
-      "answer": "福建师范大学计算机科学与技术专业，2025 级本科生，预计 2029 年毕业。",
-      "answerEn": "Computer Science undergraduate at Fujian Normal University, enrolled in 2025 and expected to graduate in 2029."
+      "answer": "福建师范大学网络空间安全专业，2025 级本科生，预计 2029 年毕业。",
+      "answerEn": "Cyberspace Security undergraduate at Fujian Normal University, enrolled in 2025 and expected to graduate in 2029."
     },
     {
       "keys": [
