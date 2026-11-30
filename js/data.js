@@ -61,6 +61,47 @@ const DATA = {
     {
       "no": "01",
       "emoji": "◈",
+      "title": "客序 · 母婴导购 AI 与客户经营工作台",
+      "titleEn": "Kexu · AI Sales & Customer Workspace",
+      "badge": "黑客松 · 已交付",
+      "badgeEn": "HACKATHON · DELIVERED",
+      "status": "done",
+      "desc": "参加福州黑客松的团队项目，面向母婴商户，整合客户档案、聊天导入、AI 客户画像、消费审核与回访待办。",
+      "descEn": "A team project presented at the Fuzhou Hackathon: a workspace for maternity and baby retailers, combining customer records, chat imports, AI profiles, transaction review and follow-up tasks.",
+      "highlights": [
+        "个人贡献：主要参与 UI，兼顾项目其他环节",
+        "项目获主办方关注，经双方协商，团队进一步开发并已完成交付"
+      ],
+      "highlightsEn": [
+        "My contribution focused on UI, with involvement in other parts of the project",
+        "The organizer expressed interest; following discussions, our team completed further development and delivery"
+      ],
+      "tags": [
+        "团队协作",
+        "UI",
+        "AI 应用"
+      ],
+      "tagsEn": [
+        "Team project",
+        "UI",
+        "AI application"
+      ],
+      "links": [
+        {
+          "label": {
+            "zh": "GitHub ↗",
+            "en": "GitHub ↗"
+          },
+          "href": "https://github.com/wenhulaojiu/hackthon-modular"
+        }
+      ],
+      "note": "展示链接为公开协作仓库；交付范围与仓库后续迭代功能以对应版本为准。",
+      "noteEn": "The link points to the public collaboration repository; delivered scope and later additions depend on the relevant version.",
+      "featured": true
+    },
+    {
+      "no": "02",
+      "emoji": "◈",
       "title": "毛线守恒 · H5",
       "titleEn": "Yarn Conservation · H5",
       "badge": "H5 移植版",
@@ -98,7 +139,7 @@ const DATA = {
       "featured": true
     },
     {
-      "no": "02",
+      "no": "03",
       "emoji": "◈",
       "title": "慢游 · 旅行路线规划",
       "titleEn": "Manyou · Travel Route Planning",
@@ -142,7 +183,7 @@ const DATA = {
       "featured": true
     },
     {
-      "no": "03",
+      "no": "04",
       "emoji": "◈",
       "title": "刘看山网页助手",
       "titleEn": "Liu Kanshan Web Assistant",
@@ -175,10 +216,10 @@ const DATA = {
       ],
       "note": "使用说明：需手动加载扩展并配置模型 API。",
       "noteEn": "Requires manual extension installation and a model API configuration.",
-      "featured": true
+      "featured": false
     },
     {
-      "no": "04",
+      "no": "05",
       "emoji": "◈",
       "title": "圈层谣言攻防战",
       "titleEn": "Circle Rumor Warfare",
@@ -223,7 +264,7 @@ const DATA = {
       "featured": false
     },
     {
-      "no": "05",
+      "no": "06",
       "emoji": "◈",
       "title": "AI 伪装狼人杀",
       "titleEn": "AI Werewolf",
@@ -260,7 +301,7 @@ const DATA = {
       "featured": false
     },
     {
-      "no": "06",
+      "no": "07",
       "emoji": "◈",
       "title": "个人作品集网站",
       "titleEn": "This Portfolio",
@@ -356,7 +397,10 @@ const DATA = {
         "插件",
         "慢游",
         "贡献",
-        "ai"
+        "ai",
+        "客序",
+        "黑客松",
+        "交付"
       ],
       "keysEn": [
         "project",
@@ -365,8 +409,8 @@ const DATA = {
         "ai",
         "contribution"
       ],
-      "answer": "项目包括毛线守恒、慢游、网页助手、谣言攻防战、狼人杀和本站。我的参与方式是通过提示词表达需求，由 AI 生成代码与实现；各项目链接和说明在项目区。",
-      "answerEn": "Projects include Yarn Conservation, Manyou, the web assistant, Rumor Warfare, Werewolf and this site. My role is describing requirements through prompts, with AI generating the implementation. See the project section for links."
+      "answer": "新增客序：福州黑客松团队项目，我主要参与 UI；项目获主办方关注，经协商进一步开发并已完成交付。其他作品包括毛线守恒、慢游和网页助手等，以提示词驱动、AI 生成实现。",
+      "answerEn": "Kexu is a Fuzhou Hackathon team project. I mainly contributed to UI; following organizer interest and discussions, the team completed further development and delivery. Other projects include Yarn Conservation, Manyou and the web assistant, implemented with AI from my prompts."
     },
     {
       "keys": [

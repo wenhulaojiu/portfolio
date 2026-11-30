@@ -2,8 +2,8 @@
 const I18N = {
   "META.title_zh": "朱洋意 · 福建师范大学 · 计算机专业 | 个人作品集",
   "META.title_en": "Zhu Yangyi · CS @ Fujian Normal University | Portfolio",
-  "META.desc_zh": "朱洋意，福建师范大学计算机专业本科生。C/C++ 基础与指针学习，提示词驱动的 AI 项目实践，寒假可到岗。",
-  "META.desc_en": "Zhu Yangyi, CS undergraduate at Fujian Normal University. C/C++ foundations through pointers, prompt-driven AI projects, available during winter break.",
+  "META.desc_zh": "朱洋意，福建师范大学计算机专业本科生。福州黑客松客序项目主要参与 UI，团队已完成交付；有 C/C++ 等编程基础，寒假可到岗。",
+  "META.desc_en": "Zhu Yangyi, CS undergraduate at Fujian Normal University. UI contributor to Kexu, a delivered Fuzhou Hackathon team project. Programming foundations in C/C++; available during winter break.",
   "nav.logo": {
     "zh": "朱洋意<span class=\"nav-logo-dot\">.</span>",
     "en": "Zhu Yangyi<span class=\"nav-logo-dot\">.</span>"
@@ -69,8 +69,8 @@ const I18N = {
     "en": "My main learning languages are C and C++, currently through pointers. I also have basic coding experience with Java, Python, SQL and HTML."
   },
   "about.p2": {
-    "zh": "喜欢探索游戏和实用工具的想法，作品涉及三猫解谜、旅行路线规划和网页阅读助手。希望在实习中继续巩固编程基础。",
-    "en": "My project ideas span a three-cat puzzle game, travel route planning and a web reading assistant. I hope to strengthen my programming foundations through an internship."
+    "zh": "参加福州黑客松团队项目「客序」，主要参与 UI。项目获主办方关注，经协商进一步开发并已完成交付；也持续探索游戏与实用工具。",
+    "en": "I participated in Kexu at the Fuzhou Hackathon, mainly contributing to UI. Following organizer interest and discussions, our team completed further development and delivery. I also explore games and practical tools."
   },
   "about.eduSchool": {
     "zh": "福建师范大学",
@@ -93,8 +93,8 @@ const I18N = {
     "en": "Project practice<span class=\"sec-title-dot\">.</span>"
   },
   "projects.sub": {
-    "zh": "我的参与方式：通过提示词描述需求，由 AI 生成代码与实现。以下展示项目成果，技术标签说明项目采用的工具。",
-    "en": "My role: expressing requirements through prompts, with AI generating the code and implementation. The projects below show the resulting applications; tags describe their technologies."
+    "zh": "客序为团队项目，本人主要参与 UI；其他个人作品通过提示词描述需求，由 AI 生成实现。技术标签说明项目使用的工具。",
+    "en": "Kexu is a team project, with my contribution focused on UI. Other personal projects were implemented by AI from my prompts. Tags describe the tools used in each project."
   },
   "contact.title": {
     "zh": "聊聊<em>实习机会</em><span class=\"sec-title-dot\">.</span>",
@@ -161,12 +161,12 @@ const I18N = {
     "en": "To be discussed"
   },
   "projects.more": {
-    "zh": "更多作品 · 3 项",
-    "en": "More projects · 3"
+    "zh": "更多作品 · 4 项",
+    "en": "More projects · 4"
   },
   "footer.note": {
-    "zh": "个人作品集 · 提示词驱动的项目实践",
-    "en": "Personal portfolio · Prompt-driven project practice"
+    "zh": "个人作品集 · 团队项目与 AI 辅助实践",
+    "en": "Portfolio · Team projects & AI-assisted practice"
   }
 };
 
